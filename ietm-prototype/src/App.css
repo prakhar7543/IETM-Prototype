@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.appContainer {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.sideBar {
+  width: 320px;
+  height: 100vh;
+  background: #f3f3f3;
+  padding: 15px;
+  border-right: 1px solid #ddd;
+}
+
+.sideBarItem {
+  padding: 10px;
+  margin: 5px 0;
+  background: white;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.sideBarItem:hover {
+  background: #e9e9e9;
+}
+
+.mainBar {
+  .main-content {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+    /* max-width: 900px;   optional, makes content look neat */
+  }
+}
+
+.inputBar input {
+  width: 250px;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.contentBox {
+  margin-bottom: 30px;
+}
+
+.contentImages img {
+  width: 600px;
+  height: 700px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+}
+
+/* .contentImages img{
+  object-fit: contain;
+  object-position: center;
+} */
+
+.mainBar {
+  padding: 20px;
+}
+
+.trouble button {
+  display: block;
+  margin: 10px 0;
+  padding: 22px;
+  width: 315px;
+  cursor: pointer;
+  background-color: #9e9e9e38;
+}
+
+.trouble button:hover{
+  border-color: #03A9F4;;
+}
+
+.trouble{
+  padding-bottom: 20px;
+}
+
+.result{
+   margin-top: 10px;
+  padding: 10px;
+  background: #00BCD4;;
+  border: 1px solid #ffeeba;
+}
+
+.placeholder {
+  color: gray;
+}

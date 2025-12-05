@@ -1,0 +1,93 @@
+{
+  "sections": [
+    {
+      "id": 1,
+      "title": "Introduction",
+      "content": "Welcome to the Smart Air Purifier X100. This IETM helps you understand how to install, operate, maintain, and troubleshoot the purifier.",
+      "images": ["intro_airpurifier.png"],
+      "steps": []
+    },
+    {
+      "id": 2,
+      "title": "Safety Instructions",
+      "content": "Follow these safety precautions to avoid damage or injury.",
+      "images": ["safety_airpurifier.png"],
+      "steps": [
+        "Unplug the purifier before cleaning.",
+        "Do not insert objects into the air vents.",
+        "Keep the purifier away from water.",
+        "Do not block the air intake area."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Installation Procedure",
+      "content": "Follow these steps to install and set up the air purifier.",
+      "images": ["install_airpurifier.png"],
+      "steps": [
+        "Unbox the purifier carefully.",
+        "Remove protective covers from the filter.",
+        "Place the purifier at least 20 cm away from walls.",
+        "Connect the power cable to a standard socket."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Operation",
+      "content": "Learn how to use the Smart Air Purifier X100.",
+      "images": ["operation_airpurifier.png"],
+      "steps": [
+        "Press the power button to turn on the purifier.",
+        "Select the desired fan speed mode.",
+        "Enable Auto Mode for automatic air quality adjustment.",
+        "Monitor air quality on the LED indicator."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Filter Replacement",
+      "content": "Replace filters periodically for best air purification performance.",
+      "images": ["filter_replacement.png"],
+      "steps": [
+        "Turn off and unplug the purifier.",
+        "Open the back cover.",
+        "Remove the old filter and dispose of it.",
+        "Insert a new filter and close the cover."
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Maintenance",
+      "content": "Perform routine maintenance to ensure long life.",
+      "images": ["maintenance_airpurifier.png"],
+      "steps": [
+        "Wipe the outer body with a dry cloth.",
+        "Clean the air intake area weekly.",
+        "Check for dust buildup near vents.",
+        "Ensure the purifier is placed on a stable surface."
+      ]
+    }
+  ],
+
+  "troubleshooting": {
+    "question": "What issue are you facing?",
+    "options": [
+      {
+        "option": "Air purifier not turning on",
+        "answer": "Check if the power cable is connected properly. Try a different wall socket."
+      },
+      {
+        "option": "Weak airflow",
+        "answer": "The filter may be clogged. Remove and clean or replace the filter."
+      },
+      {
+        "option": "Unusual noise",
+        "answer": "Ensure the purifier is placed on a flat surface. Check for loose components."
+      },
+      {
+        "option": "Bad smell from purifier",
+        "answer": "The filter might be saturated with pollutants. Replace the filter immediately."
+      }
+    ]
+  }
+}
